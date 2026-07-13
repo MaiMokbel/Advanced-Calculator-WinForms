@@ -1,0 +1,40 @@
+C:\WinFormsApp211111\WinFormsApp211111\obj\Debug\net8.0-windows\WinFormsApp211111.csproj.AssemblyReference.cache
+C:\WinFormsApp211111\WinFormsApp211111\obj\Debug\net8.0-windows\WinFormsApp211111.Form1.resources
+C:\WinFormsApp211111\WinFormsApp211111\obj\Debug\net8.0-windows\WinFormsApp211111.csproj.GenerateResource.cache
+C:\WinFormsApp211111\WinFormsApp211111\obj\Debug\net8.0-windows\WinFormsApp211111.GeneratedMSBuildEditorConfig.editorconfig
+C:\WinFormsApp211111\WinFormsApp211111\obj\Debug\net8.0-windows\WinFormsApp211111.AssemblyInfoInputs.cache
+C:\WinFormsApp211111\WinFormsApp211111\obj\Debug\net8.0-windows\WinFormsApp211111.AssemblyInfo.cs
+C:\WinFormsApp211111\WinFormsApp211111\obj\Debug\net8.0-windows\WinFormsApp211111.csproj.CoreCompileInputs.cache
+C:\WinFormsApp211111\WinFormsApp211111\bin\Debug\net8.0-windows\WinFormsApp211111.exe
+C:\WinFormsApp211111\WinFormsApp211111\bin\Debug\net8.0-windows\WinFormsApp211111.deps.json
+C:\WinFormsApp211111\WinFormsApp211111\bin\Debug\net8.0-windows\WinFormsApp211111.runtimeconfig.json
+C:\WinFormsApp211111\WinFormsApp211111\bin\Debug\net8.0-windows\WinFormsApp211111.dll
+C:\WinFormsApp211111\WinFormsApp211111\bin\Debug\net8.0-windows\WinFormsApp211111.pdb
+C:\WinFormsApp211111\WinFormsApp211111\bin\Debug\net8.0-windows\OxyPlot.dll
+C:\WinFormsApp211111\WinFormsApp211111\bin\Debug\net8.0-windows\OxyPlot.WindowsForms.dll
+C:\WinFormsApp211111\WinFormsApp211111\obj\Debug\net8.0-windows\WinForms.4796E2CD.Up2Date
+C:\WinFormsApp211111\WinFormsApp211111\obj\Debug\net8.0-windows\WinFormsApp211111.dll
+C:\WinFormsApp211111\WinFormsApp211111\obj\Debug\net8.0-windows\refint\WinFormsApp211111.dll
+C:\WinFormsApp211111\WinFormsApp211111\obj\Debug\net8.0-windows\WinFormsApp211111.pdb
+C:\WinFormsApp211111\WinFormsApp211111\obj\Debug\net8.0-windows\WinFormsApp211111.genruntimeconfig.cache
+C:\WinFormsApp211111\WinFormsApp211111\obj\Debug\net8.0-windows\ref\WinFormsApp211111.dll
+D:\AASTMT\semester4 MAI\OOP\New folder\WinFormsApp211111\WinFormsApp211111\bin\Debug\net8.0-windows\WinFormsApp211111.exe
+D:\AASTMT\semester4 MAI\OOP\New folder\WinFormsApp211111\WinFormsApp211111\bin\Debug\net8.0-windows\WinFormsApp211111.deps.json
+D:\AASTMT\semester4 MAI\OOP\New folder\WinFormsApp211111\WinFormsApp211111\bin\Debug\net8.0-windows\WinFormsApp211111.runtimeconfig.json
+D:\AASTMT\semester4 MAI\OOP\New folder\WinFormsApp211111\WinFormsApp211111\bin\Debug\net8.0-windows\WinFormsApp211111.dll
+D:\AASTMT\semester4 MAI\OOP\New folder\WinFormsApp211111\WinFormsApp211111\bin\Debug\net8.0-windows\WinFormsApp211111.pdb
+D:\AASTMT\semester4 MAI\OOP\New folder\WinFormsApp211111\WinFormsApp211111\bin\Debug\net8.0-windows\OxyPlot.dll
+D:\AASTMT\semester4 MAI\OOP\New folder\WinFormsApp211111\WinFormsApp211111\bin\Debug\net8.0-windows\OxyPlot.WindowsForms.dll
+D:\AASTMT\semester4 MAI\OOP\New folder\WinFormsApp211111\WinFormsApp211111\obj\Debug\net8.0-windows\WinFormsApp211111.csproj.AssemblyReference.cache
+D:\AASTMT\semester4 MAI\OOP\New folder\WinFormsApp211111\WinFormsApp211111\obj\Debug\net8.0-windows\WinFormsApp211111.Form1.resources
+D:\AASTMT\semester4 MAI\OOP\New folder\WinFormsApp211111\WinFormsApp211111\obj\Debug\net8.0-windows\WinFormsApp211111.csproj.GenerateResource.cache
+D:\AASTMT\semester4 MAI\OOP\New folder\WinFormsApp211111\WinFormsApp211111\obj\Debug\net8.0-windows\WinFormsApp211111.GeneratedMSBuildEditorConfig.editorconfig
+D:\AASTMT\semester4 MAI\OOP\New folder\WinFormsApp211111\WinFormsApp211111\obj\Debug\net8.0-windows\WinFormsApp211111.AssemblyInfoInputs.cache
+D:\AASTMT\semester4 MAI\OOP\New folder\WinFormsApp211111\WinFormsApp211111\obj\Debug\net8.0-windows\WinFormsApp211111.AssemblyInfo.cs
+D:\AASTMT\semester4 MAI\OOP\New folder\WinFormsApp211111\WinFormsApp211111\obj\Debug\net8.0-windows\WinFormsApp211111.csproj.CoreCompileInputs.cache
+D:\AASTMT\semester4 MAI\OOP\New folder\WinFormsApp211111\WinFormsApp211111\obj\Debug\net8.0-windows\WinForms.4796E2CD.Up2Date
+D:\AASTMT\semester4 MAI\OOP\New folder\WinFormsApp211111\WinFormsApp211111\obj\Debug\net8.0-windows\WinFormsApp211111.dll
+D:\AASTMT\semester4 MAI\OOP\New folder\WinFormsApp211111\WinFormsApp211111\obj\Debug\net8.0-windows\refint\WinFormsApp211111.dll
+D:\AASTMT\semester4 MAI\OOP\New folder\WinFormsApp211111\WinFormsApp211111\obj\Debug\net8.0-windows\WinFormsApp211111.pdb
+D:\AASTMT\semester4 MAI\OOP\New folder\WinFormsApp211111\WinFormsApp211111\obj\Debug\net8.0-windows\WinFormsApp211111.genruntimeconfig.cache
+D:\AASTMT\semester4 MAI\OOP\New folder\WinFormsApp211111\WinFormsApp211111\obj\Debug\net8.0-windows\ref\WinFormsApp211111.dll
